@@ -1,0 +1,6 @@
+{
+  "name": "KGP CareFinder",
+  "description": "Emergency triage, live hospital telemetry, OPD schedules, and transit routing for B.C. Roy Technology Hospital and Kharagpur healthcare facilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

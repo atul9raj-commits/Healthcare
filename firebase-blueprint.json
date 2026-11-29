@@ -1,0 +1,67 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private patient and commuter profile linked to phone number or Google sign-in.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID of the user",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Full name of the user",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "phoneNumber": {
+          "type": "string",
+          "description": "Verified or saved mobile phone number",
+          "minLength": 7,
+          "maxLength": 20,
+          "pattern": "^\\+?[0-9\\s\\-]{7,18}$"
+        },
+        "locality": {
+          "type": "string",
+          "description": "Preferred Kharagpur locality or campus hall",
+          "maxLength": 80
+        },
+        "bloodGroup": {
+          "type": "string",
+          "description": "Patient blood group for emergency triage",
+          "maxLength": 10
+        },
+        "emergencyContact": {
+          "type": "string",
+          "description": "ICE emergency family contact phone number",
+          "maxLength": 20
+        },
+        "authMethod": {
+          "type": "string",
+          "description": "Authentication method used",
+          "enum": ["phone", "google"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of initial profile creation"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of latest update"
+        }
+      },
+      "required": ["uid", "displayName", "phoneNumber", "authMethod", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private user profile isolated strictly to the owning authenticated user."
+    }
+  }
+}

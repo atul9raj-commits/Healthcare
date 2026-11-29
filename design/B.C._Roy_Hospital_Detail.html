@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_stack" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;800&amp;family=Atkinson+Hyperlegible+Next:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0f1416;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface-container-highest":"#303638","tertiary":"#95d3be","secondary-fixed":"#89f3f6","on-primary-fixed-variant":"#004e5f","on-secondary-fixed":"#002021","surface-tint":"#8bd1e8","primary-container":"#005f73","on-primary-fixed":"#001f27","secondary":"#6bd7da","on-primary":"#003642","surface-bright":"#353a3c","primary-fixed-dim":"#8bd1e8","tertiary-container":"#226150","primary":"#8bd1e8","surface-dim":"#0f1416","surface-container":"#1b2022","on-tertiary-fixed-variant":"#0b5040","on-primary-container":"#91d7ee","surface-container-high":"#262b2d","inverse-on-surface":"#2c3133","primary-fixed":"#b2ebff","background":"#0f1416","secondary-container":"#28a0a3","surface-container-lowest":"#0a0f11","on-secondary-container":"#002f30","on-tertiary":"#00382c","on-error-container":"#ffdad6","on-secondary":"#003738","error":"#ffb4ab","on-background":"#dfe3e6","on-surface-variant":"#bfc8cc","secondary-fixed-dim":"#6bd7da","surface-container-low":"#171c1e","on-tertiary-container":"#9bd9c4","tertiary-fixed":"#b0efda","tertiary-fixed-dim":"#95d3be","surface-variant":"#303638","on-surface":"#dfe3e6","on-tertiary-fixed":"#002018","inverse-surface":"#dfe3e6","on-error":"#690005","on-secondary-fixed-variant":"#004f51","inverse-primary":"#13677b","error-container":"#93000a","outline":"#899296","surface":"#0f1416","outline-variant":"#3f484c"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-xl":"2rem","margin-tablet":"2rem","margin":"1rem","space-md":"1rem","gutter":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","margin-desktop":"3rem","gutter-desktop":"2rem","space-xs":"0.25rem","gutter-tablet":"1.5rem"},fontFamily:{"headline-md":["Epilogue"],"headline-lg":["Epilogue"],"body-md":["Atkinson Hyperlegible Next"],"label-sm":["Atkinson Hyperlegible Next"],"headline-lg-mobile":["Epilogue"],"label-lg":["Atkinson Hyperlegible Next"],"label-md":["Atkinson Hyperlegible Next"],"headline-xl-mobile":["Epilogue"],"body-sm":["Atkinson Hyperlegible Next"],"headline-sm":["Epilogue"],"body-lg":["Atkinson Hyperlegible Next"],"headline-xl":["Epilogue"]},fontSize:{"headline-md":["22px",{lineHeight:"28px",letterSpacing:"-0.01em",fontWeight:"700"}],"headline-lg":["32px",{lineHeight:"40px",letterSpacing:"-0.02em",fontWeight:"700"}],"body-md":["16px",{lineHeight:"24px",letterSpacing:"0.01em",fontWeight:"400"}],"label-sm":["11px",{lineHeight:"14px",letterSpacing:"0.08em",fontWeight:"600"}],"headline-lg-mobile":["24px",{lineHeight:"30px",letterSpacing:"-0.01em",fontWeight:"700"}],"label-lg":["14px",{lineHeight:"18px",letterSpacing:"0.06em",fontWeight:"700"}],"label-md":["12px",{lineHeight:"16px",letterSpacing:"0.05em",fontWeight:"600"}],"headline-xl-mobile":["30px",{lineHeight:"36px",letterSpacing:"-0.02em",fontWeight:"800"}],"body-sm":["14px",{lineHeight:"20px",letterSpacing:"0.015em",fontWeight:"400"}],"headline-sm":["18px",{lineHeight:"24px",letterSpacing:"0em",fontWeight:"600"}],"body-lg":["18px",{lineHeight:"28px",letterSpacing:"0.01em",fontWeight:"400"}],"headline-xl":["40px",{lineHeight:"48px",letterSpacing:"-0.03em",fontWeight:"800"}]}}}</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.4)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><button aria-label="Go back" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:bg-surface-container transition-colors shrink-0" onclick="history.back()"><span class="material-symbols-outlined text-[24px]">arrow_back</span></button><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface truncate">Facility Detail</span><span class="font-label-sm text-label-sm tracking-wide text-secondary truncate">KGP CareFinder</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">bookmark_border</span></button><button class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors"><span class="material-symbols-outlined text-[22px]">share</span></button></div></div></header><main class="flex flex-col relative w-full pt-16 pb-safe bg-surface min-h-screen"><div class="flex flex-col w-full pb-12">
+<!-- Top Ambient Telemetry Strip -->
+<div class="px-margin pt-space-sm pb-space-xs flex items-center justify-between bg-surface-container-lowest">
+<div class="flex items-center gap-space-xs">
+<span class="inline-block w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-tertiary tracking-wider uppercase">Live Telemetry Synchronized</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">NODE ID: KGP-BCRTH-01</span>
+</div>
+<!-- Hero Header & Status Block -->
+<div class="px-margin pt-space-md pb-space-lg flex flex-col gap-space-sm bg-surface-container-low">
+<div class="flex flex-wrap items-center gap-space-xs">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">Verified Tier-1 Facility</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-primary-container text-on-primary-container">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.8 (1,240 Reviews)</span>
+</div>
+<div class="inline-flex items-center gap-1.5 px-2 py-1 rounded bg-surface-container-highest text-tertiary">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span>
+<span class="font-label-sm text-label-sm">Open 24/7 • Emergency Ready</span>
+</div>
+</div>
+<div class="flex flex-col mt-1">
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface tracking-tight">
+        B.C. Roy Technology Hospital
+      </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
+        IIT Kharagpur Central Healthcare Facility • Serving IIT Campus, Scholars Enclave &amp; Kharagpur Sub-Division
+      </p>
+</div>
+<!-- Verified Distance & Address Box -->
+<div class="mt-2 p-space-md rounded-xl bg-surface-container flex flex-col gap-2">
+<div class="flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-[20px] shrink-0 mt-0.5">location_on</span>
+<div class="flex flex-col min-w-0">
+<span class="font-body-sm text-body-sm text-on-surface font-semibold">
+            IIT Kharagpur Campus, Main Hospital Gate, Kharagpur, Paschim Medinipur, West Bengal 721302
+          </span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim mt-0.5">
+            Scholars Ave Junction (Opposite Nehru Museum &amp; Tech Market Exit)
+          </span>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2 text-on-surface-variant">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-tertiary text-[18px]">near_me</span>
+<span class="font-label-md text-label-md text-on-surface">1.2 km from Prembazar Gate</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">directions_car</span>
+<span class="font-label-md text-label-md text-secondary">5 min transit via Scholars Ave</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Emergency Action HUD -->
+<div class="px-margin py-space-md bg-surface flex flex-col gap-space-sm">
+<div class="grid grid-cols-1 gap-2">
+<!-- Direct Dispatch / Urgent Phone -->
+<a class="w-full flex items-center justify-between p-space-md rounded-xl bg-error-container text-on-error-container shadow-md active:scale-[0.99] transition-transform" href="tel:+913222281008">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-lg bg-on-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-error text-[28px]" style="font-variation-settings: 'FILL' 1;">emergency</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm tracking-wider uppercase opacity-90">Trauma Desk Direct Bypass</span>
+<span class="font-headline-sm text-headline-sm font-bold tracking-tight text-on-error-container">Call +91 3222 281008</span>
+</div>
+</div>
+<div class="flex items-center gap-1 px-3 py-1.5 rounded bg-on-error text-error font-label-md text-label-md shrink-0">
+<span>PRIORITY</span>
+<span class="material-symbols-outlined text-[16px]">call</span>
+</div>
+</a>
+<!-- Sub Actions Grid -->
+<div class="grid grid-cols-3 gap-2">
+<button class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-center group" id="scrollRouteBtn">
+<span class="material-symbols-outlined text-primary text-[24px] mb-1 group-active:scale-95">alt_route</span>
+<span class="font-label-md text-label-md text-on-surface">Live Route</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">5 min ETA</span>
+</button>
+<button class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-center group" onclick="document.getElementById('opdSection').scrollIntoView({behavior: 'smooth'})">
+<span class="material-symbols-outlined text-secondary text-[24px] mb-1 group-active:scale-95">calendar_month</span>
+<span class="font-label-md text-label-md text-on-surface">Book OPD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Consultation</span>
+</button>
+<button class="flex flex-col items-center justify-center p-3 rounded-lg bg-surface-container hover:bg-surface-container-high transition-colors text-center group" id="shareLocationBtn">
+<span class="material-symbols-outlined text-tertiary text-[24px] mb-1 group-active:scale-95">share_location</span>
+<span class="font-label-md text-label-md text-on-surface">Share GPS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">SMS/WhatsApp</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Live Google Maps Route Preview Card -->
+<div class="px-margin py-space-sm" id="routeMapContainer">
+<div class="flex flex-col rounded-xl overflow-hidden bg-surface-container-low shadow-lg">
+<div class="p-space-md bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">navigation</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Transit Vector &amp; Live Route</h2>
+<p class="font-label-sm text-label-sm text-tertiary">Real-time corridor telemetry</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm font-semibold">CLEAR ROAD</span>
+</div>
+<!-- Static Map Container -->
+<div class="relative w-full h-52 bg-surface-container-highest">
+<div class="w-full h-full bg-cover bg-center" data-location="B.C. Roy Technology Hospital, IIT Kharagpur, West Bengal" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOuffi2KH4Y_0WaAAGZ14RW8ZgmE7eOr8rrVmY-uwKehWqS7P7hmdQIlrtTMBfdYqw0praGk_TzOTofkizKyMhDZKBsldNkfoO8bopSKb31eVjyGUhp08tw6nN2VihpJJpD51kMUP8I88mC1tBBGrP9uMGpBPYPcgttCKCUKLb83G7Avjtjh-KfZjb83bd95cHGQR-HgZVpv0ZMNtzS_BtlBT3RxbGllMv48f8OKg');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-transparent to-transparent opacity-80 pointer-events-none"></div>
+<!-- Overlaid Route Chips -->
+<div class="absolute top-3 left-3 flex flex-col gap-1.5">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-lowest/90 backdrop-blur text-on-surface">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span class="font-label-sm text-label-sm">Origin: KGP Station / Prembazar Gate</span>
+</div>
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded bg-surface-container-lowest/90 backdrop-blur text-tertiary">
+<span class="material-symbols-outlined text-[14px]">turn_sharp_right</span>
+<span class="font-label-sm text-label-sm">Via Scholars Ave (No Rail Crossing Delay)</span>
+</div>
+</div>
+<div class="absolute bottom-3 left-3 right-3 flex items-center justify-between">
+<div class="px-3 py-1.5 rounded-lg bg-surface-container-lowest/95 backdrop-blur flex items-center gap-2 shadow-md">
+<span class="material-symbols-outlined text-primary text-[20px]">timer</span>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary leading-tight">5 mins</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1.2 km • Normal Flow</span>
+</div>
+</div>
+<a class="px-4 py-2.5 rounded-lg bg-primary hover:bg-primary-fixed-dim text-on-primary font-label-lg text-label-lg flex items-center gap-1.5 shadow-md active:scale-95 transition-transform" href="https://maps.google.com/?q=BC+Roy+Technology+Hospital+IIT+Kharagpur" rel="noopener noreferrer" target="_blank">
+<span>Start Turn-by-Turn</span>
+<span class="material-symbols-outlined text-[18px]">directions</span>
+</a>
+</div>
+</div>
+<div class="p-space-sm bg-surface-container flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px] text-tertiary">traffic</span>
+          Zero congestion on Campus Ring Road
+        </span>
+<span class="font-mono">GATE-PASS AUTO BYPASS</span>
+</div>
+</div>
+</div>
+<!-- Key Emergency & Care Capabilities Grid (Tactical HUD) -->
+<div class="px-margin py-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface">Emergency &amp; Care Capabilities</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Bed Counts &amp; Diagnostics Readiness</span>
+</div>
+<span class="px-2 py-1 rounded bg-surface-container-high text-tertiary font-label-sm text-label-sm font-semibold">Triage Ready</span>
+</div>
+<!-- Telemetry Cards -->
+<div class="grid grid-cols-1 gap-2.5">
+<!-- ICU & Trauma Bay -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">bed</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">ICU &amp; Ventilator Unit</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Dedicated Critical Life Support Bay</p>
+</div>
+</div>
+<div class="text-right">
+<span class="font-headline-md text-headline-md text-tertiary font-bold">14</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">Beds Free</span>
+</div>
+</div>
+<div class="w-full bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-tertiary h-1.5 rounded-full" style="width: 65%;"></div>
+</div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-1">
+<span>Capacity: 22 Total Ventilator Suites</span>
+<span class="text-tertiary flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Critical Care Nurse on Standby
+          </span>
+</div>
+</div>
+<!-- 24/7 Trauma Bay -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-surface-container-highest text-error flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">vital_signs</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">24/7 Level-2 Trauma Bay</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Poly-trauma stabilization, Burns &amp; Cardiac</p>
+</div>
+</div>
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase font-bold">Active</span>
+</div>
+<!-- On-Site Blood Bank -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">bloodtype</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">On-Site State Blood Bank</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Refrigerated component inventory</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary font-semibold">Verified 18m ago</span>
+</div>
+<div class="grid grid-cols-4 gap-2 pt-1">
+<div class="p-2 rounded bg-surface-container text-center flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">O+ Positive</span>
+<span class="font-headline-sm text-headline-sm text-tertiary mt-0.5">24 Units</span>
+</div>
+<div class="p-2 rounded bg-surface-container text-center flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">B+ Positive</span>
+<span class="font-headline-sm text-headline-sm text-tertiary mt-0.5">19 Units</span>
+</div>
+<div class="p-2 rounded bg-surface-container text-center flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">A+ Positive</span>
+<span class="font-headline-sm text-headline-sm text-on-surface mt-0.5">8 Units</span>
+</div>
+<div class="p-2 rounded bg-surface-container text-center flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant">AB- / O-</span>
+<span class="font-headline-sm text-headline-sm text-secondary-fixed-dim mt-0.5">3 Units</span>
+</div>
+</div>
+</div>
+<!-- Diagnostics & Pharmacy 2-Col Grid -->
+<div class="grid grid-cols-2 gap-2">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-[22px]">chips</span>
+<h3 class="font-label-lg text-label-lg text-on-surface">NABL Lab</h3>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Full haematology, troponin, PCR stat testing in 30 mins.</p>
+<span class="mt-2 text-primary font-label-sm text-label-sm font-semibold">Fast STAT Available</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col justify-between">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">local_pharmacy</span>
+<h3 class="font-label-lg text-label-lg text-on-surface">24/7 Pharmacy</h3>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Essential critical medicines, antivenom &amp; cardiac vials.</p>
+<span class="mt-2 text-tertiary font-label-sm text-label-sm font-semibold">Counter Unlocked</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Facility Visual Tour Placeholders -->
+<div class="px-margin py-space-sm">
+<div class="flex items-center justify-between mb-2">
+<h3 class="font-label-lg text-label-lg uppercase tracking-wider text-on-surface-variant">Facility Architecture &amp; Bays</h3>
+<span class="font-label-sm text-label-sm text-secondary">3 Verified Snapshots</span>
+</div>
+<div class="grid grid-cols-2 gap-2">
+<div class="rounded-xl overflow-hidden h-36 relative bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Modern clinical emergency bay inside B.C. Roy Technology Hospital at night, ambient teal and cyan telemetry monitors glowing softly against sleek medical-grade stainless steel counters, clean sterile medical equipment ready for trauma intake in Kharagpur." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6CuEr_znoDJ0Mp9C_d26QmvT4VhL06g6BbOQm7-qWzQkGq9uHxzEc75UW-nFObEZek8BTk1-hNPpTkInGryg1ATVLAHEsRod0Wu8LcautB89JHTlF7jF9rPiucvnUHRLvpHemXk1n8Wqf1A1xBALsw3uIe6v3TNYFps32QRN28J83bVmRPYNTM60DHFn_mM33abY5Fzvzf2wA0e0yXfNa9vGIHvPMV76O9w52gTI"/>
+<div class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-on-surface font-label-sm text-label-sm backdrop-blur">
+          Trauma Intake Bay 01
+        </div>
+</div>
+<div class="rounded-xl overflow-hidden h-36 relative bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Well-lit spacious modern ICU station with state-of-the-art ventilator screens, clean organized infusion pumps, calm teal ambient medical lighting, professional healthcare environment with dark tactical contrast." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO5M-WWsWB_FfZmy1ZvWRXPRBLz25aTmHVbnJIXAVa9VYptRs5CeJOBBpxsoPf2G-SLuBMeC3_YOVKECKjOyTc_dV_Nq5HqZ7PLC4BPlC0-FBBNySqEwYpg3ihGbz31PREFYyfVbWUsICw9B2rt4MBFpJV-xjzSwf9_b_awnO_RKiplr4GeK971U-7I7YfpC2-4BWoTLS715RkgX8DN5QMj5jHJ_0azFq_1xauKE8"/>
+<div class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-lowest/80 text-on-surface font-label-sm text-label-sm backdrop-blur">
+          ICU Ventilator Wing
+        </div>
+</div>
+</div>
+</div>
+<!-- Timings & Doctor Schedule Section -->
+<div class="px-margin py-space-md flex flex-col gap-space-sm" id="opdSection">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[22px]">schedule</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Operating Timings &amp; Schedules</h2>
+</div>
+<span class="px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-mono">Today: Friday</span>
+</div>
+<!-- Schedule Breakdown List -->
+<div class="flex flex-col gap-2 pt-1">
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Emergency &amp; Casualty</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Triage bay, Resuscitation &amp; Ambulance</span>
+</div>
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-md text-label-md uppercase font-bold">24 Hours / 7 Days</span>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">General OPD Consultations</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Token registration closes at 11:30 AM &amp; 4:30 PM</span>
+</div>
+<div class="text-right">
+<span class="font-label-md text-label-md text-on-surface font-semibold">08:00 AM - 12:00 PM</span>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">03:30 PM - 05:30 PM</span>
+</div>
+</div>
+<div class="flex items-center justify-between p-2.5 rounded-lg bg-surface-container">
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Diagnostic Lab Sampling</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Fasting profiles &amp; routine biochemistry</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface">07:00 AM - 02:00 PM</span>
+</div>
+</div>
+<!-- Doctor On-Call Duty Roster -->
+<div class="mt-2 pt-2 flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-secondary">Duty Medical Officers (Current Shift)</span>
+<span class="font-label-sm text-label-sm text-tertiary">Shift: 16:00 - 00:00</span>
+</div>
+<div class="grid grid-cols-1 gap-2">
+<div class="p-2.5 rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-bright flex items-center justify-center text-primary font-headline-sm text-headline-sm">
+                D
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dr. S. Mukherjee, MD</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Chief Triage Physician • Emergency Medicine</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm">In Hospital</span>
+</div>
+<div class="p-2.5 rounded-lg bg-surface-container flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-8 h-8 rounded-full bg-surface-bright flex items-center justify-center text-secondary font-headline-sm text-headline-sm">
+                A
+              </div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Dr. A. Banerjee, MS</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Trauma &amp; Orthopaedic Surgery Specialist</span>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm">On-Call (10 min)</span>
+</div>
+</div>
+</div>
+<!-- Emergency Ambulance Dispatch Direct Action Card -->
+<div class="mt-2 p-3 rounded-lg bg-surface-container-high flex items-center justify-between">
+<div class="flex items-center gap-2.5">
+<span class="material-symbols-outlined text-error text-[26px]">airport_shuttle</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Campus Ambulance Fleet</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 BLS Units • 1 ALS Cardiac Unit</span>
+</div>
+</div>
+<a class="px-3 py-1.5 rounded bg-surface-container-highest hover:bg-surface-bright text-on-surface font-label-md text-label-md flex items-center gap-1 active:scale-95 transition-transform" href="tel:+913222281009">
+<span>Dispatch Fleet</span>
+<span class="material-symbols-outlined text-[16px]">call</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Verified User Reviews & Community Feedback Section -->
+<div class="px-margin py-space-md flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<h2 class="font-headline-md text-headline-md text-on-surface">Community &amp; Patient Trust</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1,240 verified Kharagpur resident &amp; student submissions</span>
+</div>
+<button class="px-2.5 py-1 rounded bg-surface-container-high text-primary font-label-sm text-label-sm font-semibold hover:bg-surface-bright transition-colors">
+        Write Review
+      </button>
+</div>
+<!-- Rating Matrix Bento -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-lg">
+<div class="flex flex-col items-center justify-center shrink-0">
+<span class="font-headline-xl-mobile text-headline-xl-mobile text-primary font-extrabold leading-none">4.8</span>
+<div class="flex text-primary mt-1">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">98% Recommended</span>
+</div>
+<div class="flex-1 flex flex-col gap-1.5 min-w-0">
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 shrink-0 font-mono">5 ★</span>
+<div class="flex-1 bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 86%;"></div>
+</div>
+<span class="w-8 text-right font-mono">86%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 shrink-0 font-mono">4 ★</span>
+<div class="flex-1 bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 10%;"></div>
+</div>
+<span class="w-8 text-right font-mono">10%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 shrink-0 font-mono">3 ★</span>
+<div class="flex-1 bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-primary h-1.5 rounded-full" style="width: 3%;"></div>
+</div>
+<span class="w-8 text-right font-mono">3%</span>
+</div>
+<div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm">
+<span class="w-8 shrink-0 font-mono">&lt;2 ★</span>
+<div class="flex-1 bg-surface-container-highest rounded-full h-1.5 overflow-hidden">
+<div class="bg-error h-1.5 rounded-full" style="width: 1%;"></div>
+</div>
+<span class="w-8 text-right font-mono">1%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Review Items -->
+<div class="flex flex-col gap-space-sm">
+<!-- Review 1: IIT Student Night Emergency -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm text-headline-sm font-bold">
+              R
+            </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface">Rohan Sen</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Verified Student">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">IIT KGP Scholar (Patel Hall) • Verified Case</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">2 nights ago</span>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          Had a deep laceration from a bike slip near Gymkhana at 2:30 AM. Reached the emergency bay in 4 minutes. Dr. Mukherjee and the triage team were immediately attentive; sterile suturing, tetanus shot, and analgesics dispensed on the spot within 20 mins. Calm and efficient.
+        </p>
+<div class="flex items-center justify-between pt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">local_hospital</span> Emergency Bay Visit
+          </span>
+<button class="helpful-btn flex items-center gap-1 px-2 py-1 rounded bg-surface-container hover:bg-surface-bright text-on-surface transition-colors" data-count="38">
+<span class="material-symbols-outlined text-[14px]">thumb_up</span>
+<span class="count">38 Helpful</span>
+</button>
+</div>
+</div>
+<!-- Review 2: Campus Faculty Family -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm text-headline-sm font-bold">
+              P
+            </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface">Prof. A. Raychaudhuri</span>
+<span class="material-symbols-outlined text-secondary text-[16px]" title="Campus Resident">home_pin</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Campus Resident (B-Block Qtrs)</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">1 week ago</span>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          My elderly mother experienced chest congestion and mild arrhythmia. The ambulance picked us up from our residence within 7 minutes of calling the desk. Ventilator status was clear, and their on-site ECG and stat blood markers were delivered without having to drive to Medinipur.
+        </p>
+<div class="flex items-center justify-between pt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">favorite</span> Cardiac &amp; Senior Care
+          </span>
+<button class="helpful-btn flex items-center gap-1 px-2 py-1 rounded bg-surface-container hover:bg-surface-bright text-on-surface transition-colors" data-count="52">
+<span class="material-symbols-outlined text-[14px]">thumb_up</span>
+<span class="count">52 Helpful</span>
+</button>
+</div>
+</div>
+<!-- Review 3: Kharagpur Sub-Division Resident -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-2.5">
+<div class="w-9 h-9 rounded-full bg-surface-container-highest text-tertiary flex items-center justify-center font-headline-sm text-headline-sm font-bold">
+              M
+            </div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-label-lg text-label-lg text-on-surface">Manish Karmakar</span>
+<span class="material-symbols-outlined text-tertiary text-[16px]">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Prembazar Resident • Verified Patient</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">3 weeks ago</span>
+</div>
+<div class="flex text-primary">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star_border</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+          Very orderly OPD system. Outside town residents need a security pass verification at the main gate, but hospital staff processed my ortho x-ray and prescription within 45 minutes. The 24/7 internal pharmacy had all required antibiotics in stock.
+        </p>
+<div class="flex items-center justify-between pt-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1 text-tertiary">
+<span class="material-symbols-outlined text-[14px]">local_pharmacy</span> Pharmacy &amp; X-Ray
+          </span>
+<button class="helpful-btn flex items-center gap-1 px-2 py-1 rounded bg-surface-container hover:bg-surface-bright text-on-surface transition-colors" data-count="19">
+<span class="material-symbols-outlined text-[14px]">thumb_up</span>
+<span class="count">19 Helpful</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Persistent Sticky Bottom Triage Routing Dock -->
+<div class="sticky bottom-0 left-0 right-0 z-40 bg-surface-container-lowest/95 backdrop-blur-xl border-t border-transparent p-space-md shadow-[0_-8px_30px_rgba(0,0,0,0.8)]">
+<div class="flex items-center justify-between gap-space-sm">
+<div class="flex items-center gap-2 min-w-0">
+<div class="w-3 h-3 rounded-full bg-tertiary animate-pulse shrink-0"></div>
+<div class="flex flex-col min-w-0">
+<span class="font-label-md text-label-md text-on-surface font-bold truncate">BC Roy Tech Hospital</span>
+<span class="font-label-sm text-label-sm text-tertiary truncate">5 mins transit • Triage active</span>
+</div>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<a aria-label="Call emergency desk" class="h-11 px-4 rounded-lg bg-error-container text-on-error-container font-label-lg text-label-lg flex items-center gap-1.5 shadow active:scale-95 transition-transform" href="tel:+913222281008">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>Emergency Call</span>
+</a>
+<a aria-label="Get direction route" class="h-11 w-11 rounded-lg bg-primary text-on-primary flex items-center justify-center shadow active:scale-95 transition-transform" href="https://maps.google.com/?q=BC+Roy+Technology+Hospital+IIT+Kharagpur" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-[20px]">directions</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Share Modal Dialog (Hidden by Default) -->
+<div class="hidden fixed inset-0 z-50 bg-black/70 backdrop-blur-sm flex items-end justify-center p-space-md" id="shareSheet">
+<div class="w-full max-w-md rounded-2xl bg-surface-container p-space-lg flex flex-col gap-4 shadow-2xl">
+<div class="flex items-center justify-between">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Share Dispatch Location</h3>
+<button class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="closeShareBtn">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+        Send coordinates and rapid gate entry directions for B.C. Roy Technology Hospital directly to emergency contacts or responders.
+      </p>
+<div class="flex flex-col gap-2">
+<button class="w-full py-3 rounded-lg bg-primary text-on-primary font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-transform" id="copyLocBtn">
+<span class="material-symbols-outlined text-[20px]">content_copy</span>
+<span id="copyLocText">Copy GPS Coordinate Link</span>
+</button>
+<button class="w-full py-3 rounded-lg bg-surface-container-highest text-on-surface font-label-lg text-label-lg flex items-center justify-center gap-2 active:scale-95 transition-transform" id="whatsappShareBtn">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+<span>Share via WhatsApp</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+  (function initBCRoyView() {
+    // Scroll smoothly to route map
+    const routeBtn = document.getElementById('scrollRouteBtn');
+    const mapCard = document.getElementById('routeMapContainer');
+    if (routeBtn && mapCard) {
+      routeBtn.addEventListener('click', () => {
+        mapCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+    }
+
+    // Interactive Helpful Vote Counter
+    const helpfulButtons = document.querySelectorAll('.helpful-btn');
+    helpfulButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.voted === 'true') return;
+        const currentCount = parseInt(btn.getAttribute('data-count') || '0', 10);
+        const newCount = currentCount + 1;
+        btn.setAttribute('data-count', newCount);
+        btn.dataset.voted = 'true';
+        btn.classList.add('bg-primary-container', 'text-on-primary-container');
+        btn.classList.remove('bg-surface-container');
+        const countSpan = btn.querySelector('.count');
+        if (countSpan) {
+          countSpan.textContent = `${newCount} Helpful`;
+        }
+      });
+    });
+
+    // Share Location Modal Trigger
+    const shareBtn = document.getElementById('shareLocationBtn');
+    const shareSheet = document.getElementById('shareSheet');
+    const closeShareBtn = document.getElementById('closeShareBtn');
+    const copyLocBtn = document.getElementById('copyLocBtn');
+    const copyLocText = document.getElementById('copyLocText');
+    const whatsappBtn = document.getElementById('whatsappShareBtn');
+
+    const hospitalCoordString = "B.C. Roy Technology Hospital, IIT Kharagpur: https://maps.google.com/?q=22.3168,87.3105 (Emergency Desk: +91 3222 281008)";
+
+    if (shareBtn && shareSheet) {
+      shareBtn.addEventListener('click', () => {
+        shareSheet.classList.remove('hidden');
+      });
+    }
+    if (closeShareBtn && shareSheet) {
+      closeShareBtn.addEventListener('click', () => {
+        shareSheet.classList.add('hidden');
+      });
+    }
+    if (copyLocBtn && copyLocText) {
+      copyLocBtn.addEventListener('click', () => {
+        navigator.clipboard.writeText(hospitalCoordString).then(() => {
+          copyLocText.textContent = "Copied to Clipboard!";
+          setTimeout(() => {
+            copyLocText.textContent = "Copy GPS Coordinate Link";
+            shareSheet.classList.add('hidden');
+          }, 1500);
+        }).catch(() => {
+          copyLocText.textContent = "Location Copied";
+        });
+      });
+    }
+    if (whatsappBtn) {
+      whatsappBtn.addEventListener('click', () => {
+        const url = "https://wa.me/?text=" + encodeURIComponent("Emergency Route to B.C. Roy Technology Hospital (IIT Kharagpur). Desk: +913222281008. Map: https://maps.google.com/?q=22.3168,87.3105");
+        window.open(url, '_blank');
+      });
+    }
+  })();
+</script></main></body></html>
